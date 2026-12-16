@@ -37,6 +37,7 @@ L16, L17 `b1p_shared`, `b1p_excl` (calibrated versus fixed iteration counts; row
 | Randomization test | `analyze_rand.py`, `analyze_rand2.py` |
 | Per-kernel / without-K5 interaction, label-sign check | `analyze_sens.py` |
 | Cost table | `analyze_cost.py` |
+| Per-process offset (sign consistency) | `analyze_offset.py` |
 | Iteration calibration test | `analyze_b1p.py`, `analyze_b1p_int.py` |
 | Replay, predictor, misclassification (Tables 2, 3; Fig. 3) | `analyze_b1_v2.py`, `misclass_b1.py`, `sim_model.py`, `analyze_negr.py` |
 

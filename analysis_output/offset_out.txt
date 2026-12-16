@@ -1,0 +1,19 @@
+per-comparison relative mean difference (B-A)/A, A/A, INT1r vs INT1r_1proc (L8, L9, L15 unpinned/pinned) ; share of comparisons whose 10 pair differences all have one sign; sd across rounds
+  b1i_shared  None      K2_sort    INT1r: sd 0.23% median|rel| 0.12% one-sign 0% | INT1r_1proc: sd 0.27% median|rel| 0.16% one-sign 0%
+  b1i_shared  None      K4_string  INT1r: sd 0.18% median|rel| 0.14% one-sign 0% | INT1r_1proc: sd 0.37% median|rel| 0.19% one-sign 2%
+  b1i_shared  None      K5_memcpy  INT1r: sd 0.47% median|rel| 0.23% one-sign 0% | INT1r_1proc: sd 1.11% median|rel| 0.39% one-sign 0%
+  b1i_excl    None      K2_sort    INT1r: sd 0.17% median|rel| 0.13% one-sign 0% | INT1r_1proc: sd 0.15% median|rel| 0.11% one-sign 0%
+  b1i_excl    None      K4_string  INT1r: sd 0.15% median|rel| 0.09% one-sign 0% | INT1r_1proc: sd 0.29% median|rel| 0.14% one-sign 0%
+  b1i_excl    None      K5_memcpy  INT1r: sd 2.13% median|rel| 0.72% one-sign 0% | INT1r_1proc: sd 11.18% median|rel| 7.74% one-sign 57%
+  b1n_excl    unpinned  K2_sort    INT1r: sd 0.19% median|rel| 0.11% one-sign 0% | INT1r_1proc: sd 0.19% median|rel| 0.09% one-sign 2%
+  b1n_excl    unpinned  K4_string  INT1r: sd 0.21% median|rel| 0.12% one-sign 0% | INT1r_1proc: sd 0.34% median|rel| 0.25% one-sign 2%
+  b1n_excl    unpinned  K5_memcpy  INT1r: sd 2.46% median|rel| 1.20% one-sign 2% | INT1r_1proc: sd 6.52% median|rel| 3.13% one-sign 48%
+  b1n_excl    samenode  K2_sort    INT1r: sd 0.14% median|rel| 0.10% one-sign 0% | INT1r_1proc: sd 0.16% median|rel| 0.14% one-sign 0%
+  b1n_excl    samenode  K4_string  INT1r: sd 0.23% median|rel| 0.16% one-sign 0% | INT1r_1proc: sd 0.23% median|rel| 0.11% one-sign 0%
+  b1n_excl    samenode  K5_memcpy  INT1r: sd 3.11% median|rel| 0.81% one-sign 0% | INT1r_1proc: sd 6.25% median|rel| 3.05% one-sign 38%
+  b1n_excl    onecore   K2_sort    INT1r: sd 0.14% median|rel| 0.11% one-sign 0% | INT1r_1proc: sd 0.19% median|rel| 0.15% one-sign 0%
+  b1n_excl    onecore   K4_string  INT1r: sd 0.20% median|rel| 0.14% one-sign 0% | INT1r_1proc: sd 0.28% median|rel| 0.11% one-sign 2%
+  b1n_excl    onecore   K5_memcpy  INT1r: sd 0.29% median|rel| 0.20% one-sign 0% | INT1r_1proc: sd 0.75% median|rel| 0.60% one-sign 12%
+  b1n_excl    crossnode K2_sort    INT1r: sd 0.19% median|rel| 0.15% one-sign 0% | INT1r_1proc: sd 0.16% median|rel| 0.10% one-sign 0%
+  b1n_excl    crossnode K4_string  INT1r: sd 0.33% median|rel| 0.23% one-sign 0% | INT1r_1proc: sd 0.23% median|rel| 0.16% one-sign 0%
+  b1n_excl    crossnode K5_memcpy  INT1r: sd 3.55% median|rel| 3.17% one-sign 0% | INT1r_1proc: sd 11.37% median|rel| 5.44% one-sign 75%
