@@ -1,5 +1,5 @@
 # PREREG B1i — 2x2 factorial (order x process) with persistent processes (registered 2026-12-15, before any B1i data)
-Motivation (reviews 2026-12-15): the stepwise comparison follows one path (process, then order, then test). The cell "randomized order within pairs, but one persistent process per side" is missing, so process x order interaction cannot be estimated.
+Motivation: the stepwise comparison follows one path (process, then order, then test). The cell "randomized order within pairs, but one persistent process per side" is missing, so process x order interaction cannot be estimated.
 Design (Google Benchmark 1.10.0, gate build of the same kernels K1,K2,K4,K5, scale 1.00 for A and for B in A/A, 1.05 for B in the real-change arm; fixed iteration counts K1 11000, K2 230, K4 4100, K5 1730 per sample, chosen from earlier medians to give about 0.1 s; 10 samples per side; 40 rounds; design x effect order random per round; same harness code for all four cells):
 - SEQ_1proc: one process per side and kernel, 10 repetitions, A then B.
 - SEQ_nproc: one process per sample, all A samples then all B samples.
