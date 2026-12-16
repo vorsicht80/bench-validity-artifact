@@ -1,0 +1,11 @@
+shared: calibration x process interaction +10.0 [-6.9,+27.5]
+excl: calibration x process interaction +0.0 [-10.6,+11.2]
+== A/A sign check, INT1r rejected comparisons (MWU), added data sets
+  b1c_shared     rejected 2, B slower in 1; B slower in 51% of all comparisons
+  b1c_excl       rejected 6, B slower in 2; B slower in 50% of all comparisons
+  b1k_shared     rejected 4, B slower in 0; B slower in 42% of all comparisons
+  b1m_h_cpu04    rejected 8, B slower in 1; B slower in 48% of all comparisons
+  b1m_h_cpu05    rejected 5, B slower in 1; B slower in 44% of all comparisons
+  b1m_h_cpu07    rejected 6, B slower in 4; B slower in 44% of all comparisons
+  b1m_h_cpu08    rejected 8, B slower in 4; B slower in 44% of all comparisons
+  total rejected 39 B slower 13
