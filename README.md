@@ -24,6 +24,22 @@ L5 `b1c_excl`, L6 `b1h_jshared` (JMH), L7 `b1h_jexcl` (JMH), L8 `b1i_shared`,
 L9 `b1i_excl` (fixed iteration counts, includes the persistent-process cell),
 L10 `b1k_shared`, L11-L14 `b1m_h_cpu04/05/07/08`, L15 `b1n_excl` (placement control).
 
+## Which script produces what
+
+| Paper item | Script |
+|---|---|
+| Live rates and steps (Tables 4, 5, 9; Fig. 2) | `analyze_b1d.py`, `analyze_b1c.py`, `analyze_b1h.py`, `analyze_b1k.py`, `make_figs.py` |
+| Round-paired differences (Tables 6, 8) | `analyze_diffci.py` |
+| Factorial rerun (Tables 5, 6) | `analyze_b1i.py` |
+| Host comparison | `analyze_b1m.py`, `analyze_b1m_fpr.py` |
+| Placement control | `analyze_b1n.py` |
+| Randomization test | `analyze_rand.py`, `analyze_rand2.py` |
+| Per-kernel / without-K5 interaction, label-sign check | `analyze_sens.py` |
+| Cost table | `analyze_cost.py` |
+| Replay, predictor, misclassification (Tables 2, 3; Fig. 3) | `analyze_b1_v2.py`, `misclass_b1.py`, `sim_model.py`, `analyze_negr.py` |
+
+Output of each script as used in the paper is in `analysis_output/`.
+
 ## Notes
 
 - The pre-registration records in `prereg/` are lightly redacted copies; the
