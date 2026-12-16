@@ -12,6 +12,7 @@ processes, pairing in the test). The accompanying paper is in preparation.
 | `kernels/` | Benchmark kernels: Google Benchmark (`kernels.cc`; `kernels_gate.cc` adds the gate used for persistent-process alternation), JMH (`Kernels.java`), pyperf (`kernels_pyperf.py`) |
 | `scripts/run_*` | Live-run drivers (one per experiment), Slurm wrappers (`*.sh`) |
 | `scripts/analyze_*`, `scripts/*.py` | Analysis: replay and live false-positive rates, round-paired bootstrap, randomization test, K5-excluded and per-kernel interaction, cost table, figures |
+| `prereg/` | Pre-registration records, lightly redacted (see `prereg/README.md`) |
 | `data/live/<run>/raw.jsonl` | One JSON row per (round, design, effect, kernel): samples of version A and B, load average, host, validity flag |
 | `data/traces/` | Continuous traces (1200 samples each) used for replay |
 | `analysis_output/` | Text output of the analysis scripts as used in the paper |
@@ -25,7 +26,8 @@ L10 `b1k_shared`, L11-L14 `b1m_h_cpu04/05/07/08`, L15 `b1n_excl` (placement cont
 
 ## Notes
 
-- Pre-registration records are not part of this repository.
+- The pre-registration records in `prereg/` are lightly redacted copies; the
+  repository history itself does not prove when they were written.
 - Scripts were written for one Slurm cluster; absolute paths were replaced by
   `/path/to/bv0` and `/path/to/output` and must be adapted. Binaries
   (Google Benchmark 1.10.0 scaled builds, JMH 1.37 classes) are not included;

@@ -1,0 +1,10 @@
+# PREREG B1k — fifth shared-node reading of the process effect (registered 2026-12-16, before any B1k data)
+Motivation: the shared-node process effect (SEQ-1proc minus SEQ-nproc, MWU, pooled) was +19.4 and +18.1 in two Google Benchmark runs, 0.0 in JMH and -2.5 in the factorial rerun (fixed iteration counts). Question: is it present when the original calibration-based harness (--benchmark_min_time=0.1s, same code as B1d) is rerun on a shared cpu node?
+Design: run_b1d.py logic unchanged (SEQ_1proc, SEQ_nproc, INT1r; effects 1.00, 1.02, 1.05; K1,K2,K4,K5; 40 rounds; Google Benchmark 1.10.0 scaled builds gbs_*), new seed (20261216), one shared cpu-partition node (non-exclusive), output b1k_shared.
+Readings fixed now: (P1) process effect present: round-paired bootstrap 95% CI of SEQ_1proc - SEQ_nproc (MWU, A/A, pooled) excludes 0 and the point estimate is >= 10 points; (P2) absent: CI includes 0 or point estimate < 10; both outcomes are added to the tally of shared-node runs (present in 2 of 4 so far). (P3) order effect (SEQ_nproc - INT1r) >= 20 points as in all earlier shared runs; if not, reported.
+Results and any erratum go below this line.
+
+## Results (2026-12-16; analyze_b1k.py, analyze_diffci.py; 40 rounds, shared cpu02 load1 6-25, 0 invalid rows)
+Pooled A/A FPR (MWU): SEQ_1proc 55.0 [48.7,62.5], SEQ_nproc 35.0 [26.9,43.1], INT1r 2.5 (paired 6.2).
+Round-paired differences: process (SEQ_1proc - SEQ_nproc) +20.0 [+9.4,+30.0]; order (SEQ_nproc - INT1r) +32.5 [+23.1,+41.9]; pairing +3.8 [+1.2,+6.9].
+(P1) met: process effect present (>= 10 points, CI excludes 0). (P3) met: order effect 32.5 >= 20. Tally of shared-node process effect: present in 3 of 5 runs (main +19.4, CPU2 +18.1, B1k +20.0), absent in JMH (0.0) and in the fixed-iteration factorial rerun (-2.5). All three runs in which Google Benchmark calibrated the iteration count per process show it; the fixed-iteration rerun does not. This is consistent with, but does not test, a calibration contribution (idle-node process effect persisted in the fixed-iteration rerun: +35.0).

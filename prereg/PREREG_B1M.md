@@ -1,0 +1,12 @@
+# PREREG B1m — host-to-host variation of the process and order effects (registered 2026-12-16, before any B1m data)
+Question: how much do the process effect (SEQ_1proc - SEQ_nproc) and the order effect (SEQ_nproc - INT1r) vary between hosts of the same CPU model and partition, run in the same way?
+Design: the B1d/B1k design (SEQ_1proc, SEQ_nproc, INT1r; effects 1.00/1.02/1.05; K1,K2,K4,K5; Google Benchmark 1.10.0, own iteration calibration; 40 rounds; new seed 20261217), one non-exclusive 2-CPU job pinned by node name to each of four cpu-partition hosts (cpu04, cpu05, cpu07, cpu08), run at the same time. Other users' load on the hosts cannot be controlled; load1 is recorded per round and reported. No pinning of benchmark processes.
+Analysis: per host, pooled A/A rates and round-paired bootstrap CIs of the process and order effects (analyze_diffci.py); heterogeneity across hosts = range of the point estimates and a bootstrap test of equal effects across hosts (reported descriptively).
+Readings fixed now: (H1) a host shows a process effect if its CI excludes 0 and the point estimate is >= 10 points; the number of hosts (of 4) showing it is reported. (H2) the effect is said to vary between hosts if the range of the four point estimates is >= 15 points, otherwise to be consistent across hosts. (H3) the same for the order effect (>= 15 points range, or consistent). Load1 per host is reported alongside; a difference in load is not claimed to explain a difference in effect.
+Results and any erratum go below this line.
+
+## Results (2026-12-16; analyze_b1m.py, analyze_b1m_fpr.py, analyze_diffci.py; 40 rounds per host, 0 invalid rows)
+Load1 per host: median 1.0-1.1 (ranges 0.0-4.5, 0.0-11.0, 1.0-5.2, 0.0-1.3 on cpu04/05/07/08): quiet non-exclusive hosts.
+Pooled A/A FPR (MWU): cpu04 SEQ_1proc 36.9, SEQ_nproc 17.5, INT1r 5.0; cpu05 32.5/21.2/3.1; cpu07 32.5/12.5/3.8; cpu08 38.1/14.4/5.0.
+Process effect (SEQ_1proc - SEQ_nproc, pts, round-paired 95% CI): cpu04 +19.4 [+12.5,+25.6]; cpu05 +11.2 [+3.1,+18.8]; cpu07 +20.0 [+13.1,+27.5]; cpu08 +23.8 [+15.0,+32.5]. Order effect (SEQ_nproc - INT1r): +12.5 [+6.9,+18.8]; +18.1 [+11.9,+24.4]; +8.8 [+3.1,+14.4]; +9.4 [+3.8,+15.6]. Pairing: +0.0, -0.6, +1.2, +2.5 (all CIs include 0).
+(H1) met on 4 of 4 hosts. (H2) range of process effects 12.6 < 15: consistent across hosts. (H3) range of order effects 9.3 < 15: consistent across hosts.
