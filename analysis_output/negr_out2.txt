@@ -1,0 +1,2 @@
+layouts with non-positive inflation factor:  {'INT1r': [np.int64(0), 2160], 'INT2r': [np.int64(0), 2160]}  cells with >=1 such layout: {'INT1r': 0, 'INT2r': 0}  cells: {'INT1r': 36, 'INT2r': 36}
+rc=0

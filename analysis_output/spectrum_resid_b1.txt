@@ -1,0 +1,14 @@
+residual (detrended) spectrum: Nyquist power fraction; INT1 FPR; 90th percentile of nyquist fraction = 0.0029
+B1b_shared pyperf/k1_sum nyq_resid=0.9589 top20%band=0.970 INT1=1.00 INT1r=0.12
+B1b_excl pyperf/k4_string nyq_resid=0.1433 top20%band=0.213 INT1=0.97 INT1r=0.10
+R3_exclusive bytes/BenchmarkBufferNotEmptyWriteRead nyq_resid=0.0086 top20%band=0.192 INT1=0.36 INT1r=0.06
+B1b_excl pyperf/k3_hash nyq_resid=0.0237 top20%band=0.118 INT1=0.35 INT1r=0.03
+B1b_excl pyperf/k1_sum nyq_resid=0.0012 top20%band=0.025 INT1=0.22 INT1r=0.04
+B1b_shared jmh/k5_memcpy nyq_resid=0.0006 top20%band=0.115 INT1=0.20 INT1r=0.03
+B1b_excl jmh/k4_string nyq_resid=0.0002 top20%band=0.174 INT1=0.18 INT1r=0.06
+B1b_shared pyperf/k3_hash nyq_resid=0.0002 top20%band=0.074 INT1=0.12 INT1r=0.03
+R2_shared_cpu03 bytes/BenchmarkBufferNotEmptyWriteRead nyq_resid=0.0049 top20%band=0.089 INT1=0.11 INT1r=0.02
+R1_shared_cpu01 sort/BenchmarkSlicesSortInts nyq_resid=0.0000 top20%band=0.067 INT1=0.09 INT1r=0.03
+traces INT1 FPR>0.30: 4 ; residual Nyquist fraction in top decile: 4 of 4
+corr(INT1 FPR, residual nyquist fraction) over 96 traces: 0.744 ; Spearman-like rank corr: 0.193
+rc=0

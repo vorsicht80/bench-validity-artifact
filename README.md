@@ -1,0 +1,38 @@
+# Order, Process, and Pairing: false positives in A/B microbenchmarking — measurement artifact
+
+Scripts, kernels, raw measurements and analysis output
+for the study of false-positive inflation in A/B microbenchmarking (A/A
+comparisons with byte-identical binaries; collection order, number of
+processes, pairing in the test). The accompanying paper is in preparation.
+
+## Layout
+
+| Path | Content |
+|---|---|
+| `kernels/` | Benchmark kernels: Google Benchmark (`kernels.cc`; `kernels_gate.cc` adds the gate used for persistent-process alternation), JMH (`Kernels.java`), pyperf (`kernels_pyperf.py`) |
+| `scripts/run_*` | Live-run drivers (one per experiment), Slurm wrappers (`*.sh`) |
+| `scripts/analyze_*`, `scripts/*.py` | Analysis: replay and live false-positive rates, round-paired bootstrap, randomization test, K5-excluded and per-kernel interaction, cost table, figures |
+| `data/live/<run>/raw.jsonl` | One JSON row per (round, design, effect, kernel): samples of version A and B, load average, host, validity flag |
+| `data/traces/` | Continuous traces (1200 samples each) used for replay |
+| `analysis_output/` | Text output of the analysis scripts as used in the paper |
+
+## Run IDs (paper Table 1)
+
+L1 `b1d_shared`, L2 `b1d_excl`, L3 `b1d_w_shared` (second CPU model), L4 `b1c_shared`,
+L5 `b1c_excl`, L6 `b1h_jshared` (JMH), L7 `b1h_jexcl` (JMH), L8 `b1i_shared`,
+L9 `b1i_excl` (fixed iteration counts, includes the persistent-process cell),
+L10 `b1k_shared`, L11-L14 `b1m_h_cpu04/05/07/08`, L15 `b1n_excl` (placement control).
+
+## Notes
+
+- Pre-registration records are not part of this repository.
+- Scripts were written for one Slurm cluster; absolute paths were replaced by
+  `/path/to/bv0` and `/path/to/output` and must be adapted. Binaries
+  (Google Benchmark 1.10.0 scaled builds, JMH 1.37 classes) are not included;
+  `scripts/build_*.sh` rebuild them.
+- Host names in the data are cluster node names; load averages are those of the
+  node at the start of each design cell.
+- Live runs used a non-exclusive job on a node shared with other users
+  ("shared"), a job that held a whole node ("exclusive"), or a quiet
+  non-exclusive host (L11-L14); see the paper for the definitions.
+- Rows with `"ok": false` are excluded by the analysis scripts.

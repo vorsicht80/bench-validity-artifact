@@ -1,0 +1,28 @@
+== (A) interaction per kernel and without K5 (rerun B1i; MWU; (SEQ_1proc-SEQ_nproc)-(INT1r_1proc-INT1r), pts)
+  shared K1_sum      -17.5 [ -42.5,  +5.0]
+  shared K2_sort      +2.5 [ -22.5, +25.0]
+  shared K4_string   -20.0 [ -42.6,  +5.0]
+  shared K5_memcpy   +17.5 [  -7.5, +40.0]
+  shared without K5  -11.7 [ -25.0,  +1.7]
+    FPR without K5, SEQ_1proc: 39.2%
+    FPR without K5, SEQ_nproc: 48.3%
+    FPR without K5, INT1r: 1.7%
+    FPR without K5, INT1r_1proc: 4.2%
+  excl   K1_sum      +12.5 [  +2.5, +22.5]
+  excl   K2_sort     +27.5 [ +10.0, +45.0]
+  excl   K4_string   +15.0 [  -2.5, +32.5]
+  excl   K5_memcpy   +12.5 [  -7.5, +32.5]
+  excl   without K5  +18.3 [  +9.2, +27.5]
+    FPR without K5, SEQ_1proc: 21.7%
+    FPR without K5, SEQ_nproc: 3.3%
+    FPR without K5, INT1r: 3.3%
+    FPR without K5, INT1r_1proc: 3.3%
+== (B) sign of A/A rejections on INT1r (B slower than A?) per dataset and kernel: rejections / B-slower
+  b1d_shared    K1:0/0 K2:3/2 K4:0/0 K5:0/0 | share of rounds with B slower (all comps) 0.46
+  b1d_excl      K1:6/4 K2:4/3 K4:2/0 K5:0/0 | share of rounds with B slower (all comps) 0.50
+  b1d_w_shared  K1:0/0 K2:0/0 K4:0/0 K5:0/0 | share of rounds with B slower (all comps) 0.44
+  b1i_shared    K1:2/0 K2:0/0 K4:0/0 K5:0/0 | share of rounds with B slower (all comps) 0.53
+  b1i_excl      K1:2/2 K2:1/1 K4:1/0 K5:3/1 | share of rounds with B slower (all comps) 0.54
+  b1h_jshared   k2:1/1 k4:1/0 k5:0/0 | share of rounds with B slower (all comps) 0.50
+  b1h_jexcl     k2:0/0 k4:0/0 k5:1/1 | share of rounds with B slower (all comps) 0.50
+rc=0

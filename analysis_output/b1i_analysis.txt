@@ -1,0 +1,28 @@
+== shared: rows 1280 invalid 0 rounds 40 host cpu09 load1 12-33
+  SEQ_1proc    mwu  FPR 0.431 [0.344,0.519] | K1_sum:0.40 K2_sort:0.47 K4_string:0.30 K5_memcpy:0.55
+  SEQ_nproc    mwu  FPR 0.456 [0.362,0.550] | K1_sum:0.57 K2_sort:0.45 K4_string:0.42 K5_memcpy:0.38
+  INT1r        mwu  FPR 0.013 [0.000,0.031] | K1_sum:0.05 K2_sort:0.00 K4_string:0.00 K5_memcpy:0.00
+  INT1r        pair FPR 0.056 [0.025,0.094] | K1_sum:0.07 K2_sort:0.05 K4_string:0.00 K5_memcpy:0.10
+  INT1r_1proc  mwu  FPR 0.031 [0.006,0.062] | K1_sum:0.05 K2_sort:0.00 K4_string:0.07 K5_memcpy:0.00
+  INT1r_1proc  pair FPR 0.119 [0.062,0.181] | K1_sum:0.12 K2_sort:0.07 K4_string:0.17 K5_memcpy:0.10
+  measured effect S=1.05 (INT1r): K1_sum:+206.9% K2_sort:+4.5% K4_string:+4.8% K5_memcpy:+6.8%
+  power S=1.05 SEQ_1proc    K1_sum:1.00 K2_sort:1.00 K4_string:1.00 K5_memcpy:0.97
+  power S=1.05 SEQ_nproc    K1_sum:1.00 K2_sort:1.00 K4_string:1.00 K5_memcpy:1.00
+  power S=1.05 INT1r        K1_sum:1.00 K2_sort:1.00 K4_string:1.00 K5_memcpy:1.00
+  power S=1.05 INT1r_1proc  K1_sum:1.00 K2_sort:1.00 K4_string:1.00 K5_memcpy:1.00
+== excl: rows 1280 invalid 0 rounds 40 host cpu06 load1 0-1
+  SEQ_1proc    mwu  FPR 0.406 [0.344,0.469] | K1_sum:0.07 K2_sort:0.33 K4_string:0.25 K5_memcpy:0.97
+  SEQ_nproc    mwu  FPR 0.056 [0.025,0.094] | K1_sum:0.00 K2_sort:0.07 K4_string:0.03 K5_memcpy:0.12
+  INT1r        mwu  FPR 0.044 [0.019,0.075] | K1_sum:0.05 K2_sort:0.03 K4_string:0.03 K5_memcpy:0.07
+  INT1r        pair FPR 0.025 [0.006,0.050] | K1_sum:0.03 K2_sort:0.03 K4_string:0.00 K5_memcpy:0.05
+  INT1r_1proc  mwu  FPR 0.225 [0.181,0.263] | K1_sum:0.00 K2_sort:0.00 K4_string:0.10 K5_memcpy:0.80
+  INT1r_1proc  pair FPR 0.269 [0.219,0.325] | K1_sum:0.03 K2_sort:0.05 K4_string:0.17 K5_memcpy:0.82
+  measured effect S=1.05 (INT1r): K1_sum:+207.2% K2_sort:+4.4% K4_string:+4.9% K5_memcpy:+6.6%
+  power S=1.05 SEQ_1proc    K1_sum:1.00 K2_sort:1.00 K4_string:1.00 K5_memcpy:1.00
+  power S=1.05 SEQ_nproc    K1_sum:1.00 K2_sort:1.00 K4_string:1.00 K5_memcpy:0.95
+  power S=1.05 INT1r        K1_sum:1.00 K2_sort:1.00 K4_string:1.00 K5_memcpy:0.80
+  power S=1.05 INT1r_1proc  K1_sum:1.00 K2_sort:1.00 K4_string:1.00 K5_memcpy:0.78
+== readings
+ shared: I2 INT1r_1proc paired FPR 0.119 (<=0.08: False); I3 MWU 1proc 0.031 vs INT1r 0.013 -> within +5pts: True
+ excl: I2 INT1r_1proc paired FPR 0.269 (<=0.08: False); I3 MWU 1proc 0.225 vs INT1r 0.044 -> within +5pts: False
+rc=0

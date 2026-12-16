@@ -1,0 +1,45 @@
+rows 2560 invalid 0 rounds 40 host cpu03 load1 1-8
+== pooled A/A FPR (%) per design and condition (MWU; paired Wilcoxon for INT1r*); per-round bootstrap CI
+  SEQ_1proc    unpinned  mwu   36.9 [ 30.6, 43.8] | K1:12 K2:30 K4:32 K5:72
+  SEQ_1proc    samenode  mwu   30.0 [ 25.0, 35.0] | K1:2 K2:20 K4:15 K5:82
+  SEQ_1proc    onecore   mwu   35.6 [ 29.4, 41.9] | K1:2 K2:25 K4:35 K5:80
+  SEQ_1proc    crossnode mwu   48.1 [ 42.5, 54.4] | K1:42 K2:30 K4:22 K5:98
+  SEQ_nproc    unpinned  mwu   14.4 [  8.8, 20.6] | K1:20 K2:18 K4:2 K5:18
+  SEQ_nproc    samenode  mwu   12.5 [  8.1, 17.5] | K1:12 K2:8 K4:12 K5:18
+  SEQ_nproc    onecore   mwu   18.1 [ 13.1, 23.1] | K1:2 K2:10 K4:8 K5:52
+  SEQ_nproc    crossnode mwu   40.0 [ 33.1, 46.2] | K1:72 K2:18 K4:25 K5:45
+  INT1r        unpinned  mwu    3.8 [  1.2,  6.9] | K1:8 K2:2 K4:2 K5:2
+  INT1r        unpinned  pair   5.0 [  1.9,  8.1] | K1:5 K2:2 K4:8 K5:5
+  INT1r        samenode  mwu    3.8 [  1.2,  6.9] | K1:12 K2:0 K4:2 K5:0
+  INT1r        samenode  pair   4.4 [  1.9,  7.5] | K1:8 K2:0 K4:5 K5:5
+  INT1r        onecore   mwu    0.6 [  0.0,  1.9] | K1:2 K2:0 K4:0 K5:0
+  INT1r        onecore   pair   5.0 [  2.5,  8.1] | K1:8 K2:8 K4:2 K5:2
+  INT1r        crossnode mwu   24.4 [ 17.5, 31.2] | K1:55 K2:18 K4:22 K5:2
+  INT1r        crossnode pair  13.8 [  7.5, 20.0] | K1:25 K2:10 K4:15 K5:5
+  INT1r_1proc  unpinned  mwu   25.6 [ 20.6, 31.2] | K1:5 K2:8 K4:15 K5:75
+  INT1r_1proc  unpinned  pair  28.7 [ 23.8, 33.8] | K1:5 K2:12 K4:28 K5:70
+  INT1r_1proc  samenode  mwu   20.6 [ 16.2, 25.6] | K1:0 K2:10 K4:8 K5:65
+  INT1r_1proc  samenode  pair  21.2 [ 16.2, 26.2] | K1:2 K2:2 K4:15 K5:65
+  INT1r_1proc  onecore   mwu   15.6 [ 11.2, 20.0] | K1:0 K2:0 K4:12 K5:50
+  INT1r_1proc  onecore   pair  20.0 [ 14.4, 25.6] | K1:2 K2:0 K4:20 K5:57
+  INT1r_1proc  crossnode mwu   27.5 [ 23.1, 31.9] | K1:10 K2:8 K4:10 K5:82
+  INT1r_1proc  crossnode pair  28.1 [ 23.1, 33.8] | K1:8 K2:5 K4:15 K5:85
+== differences vs samenode / unpinned (MWU, points, round-paired 95% CI)
+  SEQ_1proc    unpinned  - samenode    +6.9 [  -1.9, +15.6]
+  SEQ_1proc    onecore   - samenode    +5.6 [  -2.5, +13.8]
+  SEQ_1proc    crossnode - samenode   +18.1 [ +10.6, +26.2]
+  SEQ_nproc    unpinned  - samenode    +1.9 [  -5.0,  +8.8]
+  SEQ_nproc    onecore   - samenode    +5.6 [  -1.2, +12.5]
+  SEQ_nproc    crossnode - samenode   +27.5 [ +20.0, +35.0]
+  INT1r        unpinned  - samenode    +0.0 [  -3.8,  +3.8]
+  INT1r        onecore   - samenode    -3.1 [  -5.6,  -0.6]
+  INT1r        crossnode - samenode   +20.6 [ +13.1, +28.7]
+  INT1r_1proc  unpinned  - samenode    +5.0 [  -3.1, +12.5]
+  INT1r_1proc  onecore   - samenode    -5.0 [ -11.2,  +1.2]
+  INT1r_1proc  crossnode - samenode    +6.9 [  +0.6, +13.1]
+== readings
+ N1 SEQ_1proc unpinned 36.9, samenode 30.0, onecore 35.6; both >=10 pts lower than unpinned: False
+ N2 INT1r_1proc samenode 20.6 onecore 15.6 (both <=8: False)
+ N3 crossnode - samenode per design: SEQ_1proc:+18.1 SEQ_nproc:+27.5 INT1r:+20.6 INT1r_1proc:+6.9 -> any >=10: True
+ N4 unpinned vs B1i excl (40.6/5.6/4.4/22.5): SEQ_1proc:36.9 SEQ_nproc:14.4 INT1r:3.8 INT1r_1proc:25.6
+rc=0

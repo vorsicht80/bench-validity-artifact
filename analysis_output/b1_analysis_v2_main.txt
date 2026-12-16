@@ -1,0 +1,127 @@
+done R1_shared_cpu01 bytes/BenchmarkBufferNotEmptyWriteRead
+done R1_shared_cpu01 bytes/BenchmarkReadString
+done R1_shared_cpu01 bytes/BenchmarkWriteByte
+done R1_shared_cpu01 bytes/BenchmarkWriteRune
+done R1_shared_cpu01 math_big/BenchmarkDecimalConversion
+done R1_shared_cpu01 math_big/BenchmarkHilbert
+done R1_shared_cpu01 math_big/BenchmarkParseFloatLargeExp
+done R1_shared_cpu01 math_big/BenchmarkParseFloatSmallExp
+done R1_shared_cpu01 sort/BenchmarkSearchWrappers
+done R1_shared_cpu01 sort/BenchmarkSlicesSortInts
+done R1_shared_cpu01 sort/BenchmarkSortInts
+done R1_shared_cpu01 sort/BenchmarkSortIsSorted
+done R1_shared_cpu01 strconv/BenchmarkAppendQuote
+done R1_shared_cpu01 strconv/BenchmarkAppendQuoteRune
+done R1_shared_cpu01 strconv/BenchmarkQuote
+done R1_shared_cpu01 strconv/BenchmarkQuoteRune
+done R1_shared_cpu01 strings/BenchmarkClone
+done R1_shared_cpu01 strings/BenchmarkSplitSeqEmptySeparator
+done R1_shared_cpu01 strings/BenchmarkSplitSeqMultiByteSeparator
+done R1_shared_cpu01 strings/BenchmarkSplitSeqSingleByteSeparator
+done R2_shared_cpu03 bytes/BenchmarkBufferNotEmptyWriteRead
+done R2_shared_cpu03 bytes/BenchmarkReadString
+done R2_shared_cpu03 bytes/BenchmarkWriteByte
+done R2_shared_cpu03 bytes/BenchmarkWriteRune
+done R2_shared_cpu03 math_big/BenchmarkDecimalConversion
+done R2_shared_cpu03 math_big/BenchmarkHilbert
+done R2_shared_cpu03 math_big/BenchmarkParseFloatLargeExp
+done R2_shared_cpu03 math_big/BenchmarkParseFloatSmallExp
+done R2_shared_cpu03 sort/BenchmarkSearchWrappers
+done R2_shared_cpu03 sort/BenchmarkSlicesSortInts
+done R2_shared_cpu03 sort/BenchmarkSortInts
+done R2_shared_cpu03 sort/BenchmarkSortIsSorted
+done R2_shared_cpu03 strconv/BenchmarkAppendQuote
+done R2_shared_cpu03 strconv/BenchmarkAppendQuoteRune
+done R2_shared_cpu03 strconv/BenchmarkQuote
+done R2_shared_cpu03 strconv/BenchmarkQuoteRune
+done R2_shared_cpu03 strings/BenchmarkClone
+done R2_shared_cpu03 strings/BenchmarkSplitSeqEmptySeparator
+done R2_shared_cpu03 strings/BenchmarkSplitSeqMultiByteSeparator
+done R2_shared_cpu03 strings/BenchmarkSplitSeqSingleByteSeparator
+done R3_exclusive bytes/BenchmarkBufferNotEmptyWriteRead
+done R3_exclusive bytes/BenchmarkReadString
+done R3_exclusive bytes/BenchmarkWriteByte
+done R3_exclusive bytes/BenchmarkWriteRune
+done R3_exclusive math_big/BenchmarkDecimalConversion
+done R3_exclusive math_big/BenchmarkHilbert
+done R3_exclusive math_big/BenchmarkParseFloatLargeExp
+done R3_exclusive math_big/BenchmarkParseFloatSmallExp
+done R3_exclusive sort/BenchmarkSearchWrappers
+done R3_exclusive sort/BenchmarkSlicesSortInts
+done R3_exclusive sort/BenchmarkSortInts
+done R3_exclusive sort/BenchmarkSortIsSorted
+done R3_exclusive strconv/BenchmarkAppendQuote
+done R3_exclusive strconv/BenchmarkAppendQuoteRune
+done R3_exclusive strconv/BenchmarkQuote
+done R3_exclusive strconv/BenchmarkQuoteRune
+done R3_exclusive strings/BenchmarkClone
+done R3_exclusive strings/BenchmarkSplitSeqEmptySeparator
+done R3_exclusive strings/BenchmarkSplitSeqMultiByteSeparator
+done R3_exclusive strings/BenchmarkSplitSeqSingleByteSeparator
+done B1b_shared gbench/k1_sum
+done B1b_shared gbench/k2_sort
+done B1b_shared gbench/k3_hash
+done B1b_shared gbench/k4_string
+done B1b_shared gbench/k5_memcpy
+done B1b_shared gbench/k6_chase
+done B1b_shared jmh/k1_sum
+done B1b_shared jmh/k2_sort
+done B1b_shared jmh/k3_hash
+done B1b_shared jmh/k4_string
+done B1b_shared jmh/k5_memcpy
+done B1b_shared jmh/k6_chase
+done B1b_shared pyperf/k1_sum
+done B1b_shared pyperf/k2_sort
+done B1b_shared pyperf/k3_hash
+done B1b_shared pyperf/k4_string
+done B1b_shared pyperf/k5_memcpy
+done B1b_shared pyperf/k6_chase
+own-Wilcoxon vs scipy: max |p diff|, decision disagreement: {'R1_shared_cpu01': (np.float64(0.019531), np.float64(0.0)), 'R2_shared_cpu03': (np.float64(0.016416), np.float64(0.0)), 'R3_exclusive': (np.float64(0.011216), np.float64(0.0)), 'B1b_shared': (np.float64(0.0), np.float64(0.0))}
+own-MWU vs scipy asymptotic: max |p diff|, scipy auto-vs-asymptotic decision disagreement: {'R1_shared_cpu01': (np.float64(0.0), np.float64(0.0)), 'R2_shared_cpu03': (np.float64(0.0), np.float64(0.0)), 'R3_exclusive': (np.float64(0.0), np.float64(0.0)), 'B1b_shared': (np.float64(0.0), np.float64(0.0))}
+== R1_shared_cpu01 benchmarks 20 median tau (samples) 69.0
+  INT1      replay MWU FPR median 0.009 [min 0.000 max 0.088] pooled 0.016 | predicted median 0.002 | MAE 0.014 | within10pt 1.00
+  INT2      replay MWU FPR median 0.030 [min 0.006 max 0.068] pooled 0.031 | predicted median 0.014 | MAE 0.020 | within10pt 1.00
+  INT5      replay MWU FPR median 0.104 [min 0.046 max 0.218] pooled 0.116 | predicted median 0.184 | MAE 0.065 | within10pt 0.75
+  CONTIG10  replay MWU FPR median 0.252 [min 0.055 max 0.411] pooled 0.253 | predicted median 0.325 | MAE 0.112 | within10pt 0.50
+  SEQ_gap   replay MWU FPR median 0.596 [min 0.344 max 0.936] pooled 0.626 | predicted median 0.666 | MAE 0.204 | within10pt 0.30
+  INT1 paired Wilcoxon FPR median 0.023 (in [3,7]%: 0.30); power@2% paired median 0.99 (>=80%: 0.95) vs MWU power@2% median 0.98
+  power at 1%: INT1=0.77 INT2=0.79 INT5=0.77 CONTIG10=0.82 SEQ_gap=0.83 INT1r=0.77 INT2r=0.77
+  power at 2%: INT1=0.98 INT2=0.97 INT5=0.94 CONTIG10=0.91 SEQ_gap=0.93 INT1r=0.98 INT2r=0.96
+  power at 5%: INT1=1.00 INT2=1.00 INT5=1.00 CONTIG10=1.00 SEQ_gap=1.00 INT1r=1.00 INT2r=1.00
+== R2_shared_cpu03 benchmarks 20 median tau (samples) 25.6
+  INT1      replay MWU FPR median 0.013 [min 0.000 max 0.106] pooled 0.028 | predicted median 0.004 | MAE 0.026 | within10pt 0.95
+  INT2      replay MWU FPR median 0.021 [min 0.000 max 0.071] pooled 0.025 | predicted median 0.014 | MAE 0.015 | within10pt 1.00
+  INT5      replay MWU FPR median 0.090 [min 0.054 max 0.140] pooled 0.093 | predicted median 0.140 | MAE 0.046 | within10pt 0.95
+  CONTIG10  replay MWU FPR median 0.253 [min 0.137 max 0.441] pooled 0.265 | predicted median 0.354 | MAE 0.101 | within10pt 0.65
+  SEQ_gap   replay MWU FPR median 0.590 [min 0.330 max 0.936] pooled 0.643 | predicted median 0.589 | MAE 0.169 | within10pt 0.40
+  INT1 paired Wilcoxon FPR median 0.036 (in [3,7]%: 0.40); power@2% paired median 1.00 (>=80%: 0.95) vs MWU power@2% median 0.99
+  power at 1%: INT1=0.91 INT2=0.89 INT5=0.85 CONTIG10=0.80 SEQ_gap=0.81 INT1r=0.91 INT2r=0.89
+  power at 2%: INT1=0.99 INT2=0.99 INT5=0.98 CONTIG10=0.97 SEQ_gap=0.96 INT1r=0.99 INT2r=0.98
+  power at 5%: INT1=1.00 INT2=1.00 INT5=1.00 CONTIG10=1.00 SEQ_gap=1.00 INT1r=1.00 INT2r=1.00
+== R3_exclusive benchmarks 20 median tau (samples) 1.9
+  INT1      replay MWU FPR median 0.044 [min 0.004 max 0.359] pooled 0.056 | predicted median 0.037 | MAE 0.040 | within10pt 0.95
+  INT2      replay MWU FPR median 0.041 [min 0.007 max 0.068] pooled 0.038 | predicted median 0.044 | MAE 0.014 | within10pt 1.00
+  INT5      replay MWU FPR median 0.051 [min 0.036 max 0.165] pooled 0.061 | predicted median 0.074 | MAE 0.028 | within10pt 0.95
+  CONTIG10  replay MWU FPR median 0.069 [min 0.031 max 0.361] pooled 0.086 | predicted median 0.099 | MAE 0.056 | within10pt 0.85
+  SEQ_gap   replay MWU FPR median 0.078 [min 0.026 max 0.367] pooled 0.133 | predicted median 0.144 | MAE 0.094 | within10pt 0.60
+  INT1 paired Wilcoxon FPR median 0.040 (in [3,7]%: 0.45); power@2% paired median 1.00 (>=80%: 0.95) vs MWU power@2% median 1.00
+  power at 1%: INT1=1.00 INT2=1.00 INT5=1.00 CONTIG10=1.00 SEQ_gap=1.00 INT1r=1.00 INT2r=1.00
+  power at 2%: INT1=1.00 INT2=1.00 INT5=1.00 CONTIG10=1.00 SEQ_gap=1.00 INT1r=1.00 INT2r=1.00
+  power at 5%: INT1=1.00 INT2=1.00 INT5=1.00 CONTIG10=1.00 SEQ_gap=1.00 INT1r=1.00 INT2r=1.00
+== B1b_shared benchmarks 18 median tau (samples) 14.2
+  INT1      replay MWU FPR median 0.019 [min 0.000 max 1.000] pooled 0.087 | predicted median 0.004 | MAE 0.037 | within10pt 0.83
+  INT2      replay MWU FPR median 0.021 [min 0.000 max 0.063] pooled 0.024 | predicted median 0.039 | MAE 0.016 | within10pt 1.00
+  INT5      replay MWU FPR median 0.086 [min 0.009 max 0.146] pooled 0.082 | predicted median 0.105 | MAE 0.053 | within10pt 0.89
+  CONTIG10  replay MWU FPR median 0.189 [min 0.000 max 0.491] pooled 0.210 | predicted median 0.271 | MAE 0.093 | within10pt 0.67
+  SEQ_gap   replay MWU FPR median 0.391 [min 0.000 max 0.903] pooled 0.413 | predicted median 0.458 | MAE 0.252 | within10pt 0.28
+  INT1 paired Wilcoxon FPR median 0.051 (in [3,7]%: 0.44); power@2% paired median 1.00 (>=80%: 0.94) vs MWU power@2% median 1.00
+  power at 1%: INT1=0.99 INT2=0.97 INT5=0.94 CONTIG10=0.94 SEQ_gap=0.96 INT1r=0.98 INT2r=0.96
+  power at 2%: INT1=1.00 INT2=1.00 INT5=0.99 CONTIG10=0.99 SEQ_gap=1.00 INT1r=1.00 INT2r=1.00
+  power at 5%: INT1=1.00 INT2=1.00 INT5=1.00 CONTIG10=1.00 SEQ_gap=1.00 INT1r=1.00 INT2r=1.00
+PREREG model rule: cells within 10 pts = 303/390 = 0.777 (threshold 0.70)
+   R1_shared_cpu01 0.710
+   R2_shared_cpu03 0.790
+   R3_exclusive 0.870
+   B1b_shared 0.733
+PREREG (c) exclusive SEQ_gap pooled FPR 0.133 (<=0.10 => narrower)
+rc=0

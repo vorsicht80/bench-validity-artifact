@@ -1,0 +1,23 @@
+== B1b_shared
+ gbench: median tau 12.3 | median MWU FPR: INT1 0.012 INT2 0.019 INT5 0.099 CONTIG10 0.255 SEQ_gap 0.470 | ordering holds (+-1pt): True | model within10pt 22/30=0.73 | INT1 paired FPR median 0.030, power@2% median 1.00
+     k1_sum tau 8.5 INT1:0.03/0.04 INT2:0.02/0.06 INT5:0.06/0.07 CONTIG10:0.16/0.16 SEQ_gap:0.52/0.31 | INT1 paired 0.035
+     k2_sort tau 8.2 INT1:0.01/0.00 INT2:0.01/0.04 INT5:0.11/0.12 CONTIG10:0.21/0.33 SEQ_gap:0.29/0.48 | INT1 paired 0.034
+     k3_hash tau 16.1 INT1:0.02/0.00 INT2:0.01/0.00 INT5:0.09/0.16 CONTIG10:0.38/0.46 SEQ_gap:0.72/0.61 | INT1 paired 0.027
+     k4_string tau 18.0 INT1:0.00/0.00 INT2:0.03/0.01 INT5:0.11/0.12 CONTIG10:0.30/0.38 SEQ_gap:0.42/0.57 | INT1 paired 0.009
+     k5_memcpy tau 113.5 INT1:0.00/0.00 INT2:0.02/0.02 INT5:0.13/0.21 CONTIG10:0.47/0.54 SEQ_gap:0.71/0.85 | INT1 paired 0.024
+     k6_chase tau 3.6 INT1:0.02/0.00 INT2:0.02/0.03 INT5:0.03/0.18 CONTIG10:0.14/0.31 SEQ_gap:0.35/0.34 | INT1 paired 0.045
+ jmh: median tau 1.4 | median MWU FPR: INT1 0.007 INT2 0.028 INT5 0.081 CONTIG10 0.136 SEQ_gap 0.314 | ordering holds (+-1pt): True | model within10pt 23/30=0.77 | INT1 paired FPR median 0.048, power@2% median 0.90
+     k1_sum tau 1.0 INT1:0.03/0.04 INT2:0.04/0.04 INT5:0.09/0.04 CONTIG10:0.23/0.06 SEQ_gap:0.28/0.06 | INT1 paired 0.063
+     k2_sort tau 12.4 INT1:0.00/0.02 INT2:0.06/0.05 INT5:0.08/0.04 CONTIG10:0.06/0.07 SEQ_gap:0.08/0.24 | INT1 paired 0.024
+     k3_hash tau 1.7 INT1:0.00/0.02 INT2:0.01/0.04 INT5:0.15/0.08 CONTIG10:0.19/0.09 SEQ_gap:0.61/0.14 | INT1 paired 0.036
+     k4_string tau 1.0 INT1:0.00/0.05 INT2:0.01/0.04 INT5:0.01/0.04 CONTIG10:0.00/0.06 SEQ_gap:0.01/0.07 | INT1 paired 0.001
+     k5_memcpy tau 1.1 INT1:0.21/0.03 INT2:0.07/0.04 INT5:0.08/0.04 CONTIG10:0.08/0.07 SEQ_gap:0.90/0.06 | INT1 paired 0.278
+     k6_chase tau 84.1 INT1:0.01/0.01 INT2:0.02/0.04 INT5:0.08/0.09 CONTIG10:0.22/0.24 SEQ_gap:0.35/0.58 | INT1 paired 0.059
+ pyperf: median tau 110.7 | median MWU FPR: INT1 0.035 INT2 0.020 INT5 0.081 CONTIG10 0.189 SEQ_gap 0.363 | ordering holds (+-1pt): False | model within10pt 21/30=0.70 | INT1 paired FPR median 0.074, power@2% median 1.00
+     k1_sum tau 1.0 INT1:1.00/0.87 INT2:0.00/0.00 INT5:0.01/0.03 CONTIG10:0.00/0.00 SEQ_gap:0.00/0.00 | INT1 paired 1.000
+     k2_sort tau 28.3 INT1:0.04/0.00 INT2:0.02/0.05 INT5:0.08/0.03 CONTIG10:0.24/0.15 SEQ_gap:0.48/0.44 | INT1 paired 0.052
+     k3_hash tau 90.6 INT1:0.12/0.00 INT2:0.02/0.02 INT5:0.05/0.20 CONTIG10:0.14/0.52 SEQ_gap:0.25/0.88 | INT1 paired 0.079
+     k4_string tau 220.7 INT1:0.01/0.00 INT2:0.00/0.02 INT5:0.15/0.16 CONTIG10:0.37/0.50 SEQ_gap:0.88/0.94 | INT1 paired 0.081
+     k5_memcpy tau 150.0 INT1:0.02/0.00 INT2:0.03/0.01 INT5:0.10/0.16 CONTIG10:0.48/0.50 SEQ_gap:0.50/0.89 | INT1 paired 0.070
+     k6_chase tau 130.8 INT1:0.03/0.00 INT2:0.05/0.06 INT5:0.08/0.12 CONTIG10:0.13/0.30 SEQ_gap:0.15/0.83 | INT1 paired 0.070
+rc=0

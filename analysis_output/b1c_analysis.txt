@@ -1,0 +1,48 @@
+== regime shared: valid rows 1920, rounds 40, host cpu01, load1 range 4-32
+ FPR at effect 0 (A/A), pooled over kernels (cluster bootstrap over rounds):
+   SEQ_suite mwu  FPR 0.594 [0.519,0.669] | per kernel K1_sum:0.47 K2_sort:0.45 K4_string:0.53 K5_memcpy:0.93
+   INT1      mwu  FPR 0.000 [0.000,0.000] | per kernel K1_sum:0.00 K2_sort:0.00 K4_string:0.00 K5_memcpy:0.00
+   INT1      pair FPR 0.031 [0.006,0.062] | per kernel K1_sum:0.07 K2_sort:0.00 K4_string:0.03 K5_memcpy:0.03
+   INT1r     mwu  FPR 0.013 [0.000,0.031] | per kernel K1_sum:0.03 K2_sort:0.03 K4_string:0.00 K5_memcpy:0.00
+   INT1r     pair FPR 0.069 [0.031,0.106] | per kernel K1_sum:0.17 K2_sort:0.10 K4_string:0.00 K5_memcpy:0.00
+ measured real effect (median over rounds of mean(B)/mean(A)-1), INT1r rows:
+   S=1.01: K1_sum:+196.1% K2_sort:-0.3% K4_string:+1.0% K5_memcpy:-0.8%
+   S=1.02: K1_sum:+199.1% K2_sort:+1.5% K4_string:+1.9% K5_memcpy:+0.7%
+   S=1.05: K1_sum:+207.9% K2_sort:+3.7% K4_string:+4.8% K5_memcpy:+6.3%
+ power (rejection rate) per kernel; primary test = MWU for SEQ_suite, paired Wilcoxon for INT1/INT1r:
+   S=1.01 SEQ_suite K1_sum:1.00 K2_sort:0.47 K4_string:0.60 K5_memcpy:0.85
+   S=1.01 INT1      K1_sum:1.00 K2_sort:0.15 K4_string:0.72 K5_memcpy:0.30
+   S=1.01 INT1r     K1_sum:1.00 K2_sort:0.12 K4_string:0.90 K5_memcpy:0.50
+   S=1.02 SEQ_suite K1_sum:1.00 K2_sort:0.80 K4_string:0.85 K5_memcpy:0.72
+   S=1.02 INT1      K1_sum:1.00 K2_sort:0.97 K4_string:1.00 K5_memcpy:0.30
+   S=1.02 INT1r     K1_sum:1.00 K2_sort:1.00 K4_string:1.00 K5_memcpy:0.45
+   S=1.05 SEQ_suite K1_sum:1.00 K2_sort:1.00 K4_string:1.00 K5_memcpy:1.00
+   S=1.05 INT1      K1_sum:1.00 K2_sort:1.00 K4_string:1.00 K5_memcpy:1.00
+   S=1.05 INT1r     K1_sum:1.00 K2_sort:1.00 K4_string:1.00 K5_memcpy:1.00
+== regime excl: valid rows 1920, rounds 40, host cpu02, load1 range 0-1
+ FPR at effect 0 (A/A), pooled over kernels (cluster bootstrap over rounds):
+   SEQ_suite mwu  FPR 0.350 [0.306,0.394] | per kernel K1_sum:0.05 K2_sort:0.20 K4_string:0.17 K5_memcpy:0.97
+   INT1      mwu  FPR 0.037 [0.013,0.069] | per kernel K1_sum:0.03 K2_sort:0.05 K4_string:0.05 K5_memcpy:0.03
+   INT1      pair FPR 0.025 [0.006,0.050] | per kernel K1_sum:0.05 K2_sort:0.03 K4_string:0.03 K5_memcpy:0.00
+   INT1r     mwu  FPR 0.037 [0.013,0.069] | per kernel K1_sum:0.03 K2_sort:0.03 K4_string:0.05 K5_memcpy:0.05
+   INT1r     pair FPR 0.019 [0.000,0.044] | per kernel K1_sum:0.03 K2_sort:0.03 K4_string:0.00 K5_memcpy:0.03
+ measured real effect (median over rounds of mean(B)/mean(A)-1), INT1r rows:
+   S=1.01: K1_sum:+196.1% K2_sort:-0.4% K4_string:+1.0% K5_memcpy:-0.5%
+   S=1.02: K1_sum:+199.1% K2_sort:+1.4% K4_string:+1.9% K5_memcpy:+1.1%
+   S=1.05: K1_sum:+207.9% K2_sort:+3.6% K4_string:+4.8% K5_memcpy:+6.3%
+ power (rejection rate) per kernel; primary test = MWU for SEQ_suite, paired Wilcoxon for INT1/INT1r:
+   S=1.01 SEQ_suite K1_sum:1.00 K2_sort:0.30 K4_string:0.97 K5_memcpy:0.90
+   S=1.01 INT1      K1_sum:1.00 K2_sort:0.28 K4_string:1.00 K5_memcpy:0.12
+   S=1.01 INT1r     K1_sum:1.00 K2_sort:0.35 K4_string:1.00 K5_memcpy:0.12
+   S=1.02 SEQ_suite K1_sum:1.00 K2_sort:1.00 K4_string:1.00 K5_memcpy:0.95
+   S=1.02 INT1      K1_sum:1.00 K2_sort:1.00 K4_string:1.00 K5_memcpy:0.17
+   S=1.02 INT1r     K1_sum:1.00 K2_sort:1.00 K4_string:1.00 K5_memcpy:0.03
+   S=1.05 SEQ_suite K1_sum:1.00 K2_sort:1.00 K4_string:1.00 K5_memcpy:1.00
+   S=1.05 INT1      K1_sum:1.00 K2_sort:1.00 K4_string:1.00 K5_memcpy:0.62
+   S=1.05 INT1r     K1_sum:1.00 K2_sort:1.00 K4_string:1.00 K5_memcpy:0.78
+== replay (B1b_shared traces, same gbench kernels) for comparison: MWU FPR SEQ_gap / INT1 / INT1r ; paired INT1 / INT1r
+   K1_sum SEQ_gap 0.52 INT1 0.03 INT1r 0.03 | paired INT1 0.031 INT1r 0.038
+   K2_sort SEQ_gap 0.28 INT1 0.01 INT1r 0.01 | paired INT1 0.034 INT1r 0.048
+   K4_string SEQ_gap 0.42 INT1 0.00 INT1r 0.01 | paired INT1 0.004 INT1r 0.053
+   K5_memcpy SEQ_gap 0.70 INT1 0.00 INT1r 0.01 | paired INT1 0.025 INT1r 0.046
+rc=0

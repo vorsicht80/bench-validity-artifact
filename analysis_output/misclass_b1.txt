@@ -1,0 +1,15 @@
+REAL TRACES, Mann-Whitney, 672 cells; MAE 0.059
+  threshold 0.08: unsafe cells 217, TP 191 FN 26 FP 46 TN 409 | false-safe rate 0.120 false-alarm rate 0.101
+  threshold 0.10: unsafe cells 188, TP 169 FN 19 FP 47 TN 437 | false-safe rate 0.101 false-alarm rate 0.097
+  threshold 0.15: unsafe cells 139, TP 122 FN 17 FP 58 TN 475 | false-safe rate 0.122 false-alarm rate 0.109
+    INT1      unsafe   9/96 false-safe 0.78 false-alarm 0.00 MAE 0.042
+    INT1r     unsafe   3/96 false-safe 0.33 false-alarm 0.00 MAE 0.012
+    INT2      unsafe   2/96 false-safe 0.50 false-alarm 0.00 MAE 0.019
+    INT2r     unsafe   0/96 false-safe nan false-alarm 0.00 MAE 0.010
+    INT5      unsafe  29/96 false-safe 0.14 false-alarm 0.42 MAE 0.048
+    CONTIG10  unsafe  68/96 false-safe 0.03 false-alarm 0.32 MAE 0.098
+    SEQ_gap   unsafe  77/96 false-safe 0.05 false-alarm 0.53 MAE 0.184
+SYNTHETIC gauss    MWU cells 42 unsafe 14 false-safe 0.00 false-alarm 0.04 MAE 0.015
+SYNTHETIC t3       MWU cells 42 unsafe 15 false-safe 0.00 false-alarm 0.00 MAE 0.010
+SYNTHETIC period2  MWU cells 21 unsafe 4 false-safe 0.00 false-alarm 0.00 MAE 0.025
+rc=0

@@ -1,0 +1,4 @@
+== k_shared (b1k_shared) designs ['INT1r', 'SEQ_1proc', 'SEQ_nproc']
+  process (SEQ_1proc - SEQ_nproc), MWU        +20.0 pts [  +9.4,  +30.0]  rounds=40
+  order   (SEQ_nproc - INT1r), MWU            +32.5 pts [ +23.1,  +41.9]  rounds=40
+  pairing (INT1r paired - INT1r MWU)           +3.8 pts [  +1.2,   +6.9]  rounds=40

@@ -1,0 +1,21 @@
+== main_shared (b1d_shared) designs ['INT1r', 'SEQ_1proc', 'SEQ_nproc']
+  process (SEQ_1proc - SEQ_nproc), MWU        +19.4 pts [  +8.8,  +30.6]  rounds=40
+  order   (SEQ_nproc - INT1r), MWU            +35.0 pts [ +27.5,  +42.5]  rounds=40
+  pairing (INT1r paired - INT1r MWU)           +1.9 pts [  -1.2,   +5.0]  rounds=40
+== main_excl (b1d_excl) designs ['INT1r', 'SEQ_1proc', 'SEQ_nproc']
+  process (SEQ_1proc - SEQ_nproc), MWU        +25.6 pts [ +18.8,  +32.5]  rounds=40
+  order   (SEQ_nproc - INT1r), MWU             +2.5 pts [  -3.1,   +8.1]  rounds=40
+  pairing (INT1r paired - INT1r MWU)           +0.6 pts [  -1.9,   +3.1]  rounds=40
+== cpu2 (b1d_w_shared) designs ['INT1r', 'SEQ_1proc', 'SEQ_nproc']
+  process (SEQ_1proc - SEQ_nproc), MWU        +18.1 pts [  +8.1,  +28.1]  rounds=40
+  order   (SEQ_nproc - INT1r), MWU            +39.4 pts [ +31.2,  +47.5]  rounds=40
+  pairing (INT1r paired - INT1r MWU)           +3.1 pts [  +0.6,   +5.6]  rounds=40
+== jmh_shared (b1h_jshared) designs ['INT1r', 'SEQ_1proc', 'SEQ_nproc']
+  process (SEQ_1proc - SEQ_nproc), MWU         +0.0 pts [ -11.1,  +12.5]  rounds=24
+  order   (SEQ_nproc - INT1r), MWU            +20.8 pts [  +9.7,  +33.3]  rounds=24
+  pairing (INT1r paired - INT1r MWU)           +1.4 pts [  -4.2,   +6.9]  rounds=24
+== jmh_excl (b1h_jexcl) designs ['INT1r', 'SEQ_1proc', 'SEQ_nproc']
+  process (SEQ_1proc - SEQ_nproc), MWU        +31.9 pts [ +20.8,  +41.7]  rounds=24
+  order   (SEQ_nproc - INT1r), MWU             +4.2 pts [  -2.8,  +12.5]  rounds=24
+  pairing (INT1r paired - INT1r MWU)           +0.0 pts [  -4.2,   +4.2]  rounds=24
+rc=0

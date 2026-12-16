@@ -1,0 +1,33 @@
+done B1b_shared gbench/k1_sum
+done B1b_shared gbench/k2_sort
+done B1b_shared gbench/k3_hash
+done B1b_shared gbench/k4_string
+done B1b_shared gbench/k5_memcpy
+done B1b_shared gbench/k6_chase
+done B1b_shared jmh/k1_sum
+done B1b_shared jmh/k2_sort
+done B1b_shared jmh/k3_hash
+done B1b_shared jmh/k4_string
+done B1b_shared jmh/k5_memcpy
+done B1b_shared jmh/k6_chase
+done B1b_shared pyperf/k1_sum
+done B1b_shared pyperf/k2_sort
+done B1b_shared pyperf/k3_hash
+done B1b_shared pyperf/k4_string
+done B1b_shared pyperf/k5_memcpy
+done B1b_shared pyperf/k6_chase
+own-Wilcoxon vs scipy: max |p diff|, decision disagreement: {'B1b_shared': (np.float64(0.0), np.float64(0.0))}
+own-MWU vs scipy asymptotic: max |p diff|, scipy auto-vs-asymptotic decision disagreement: {'B1b_shared': (np.float64(0.0), np.float64(0.0))}
+== B1b_shared benchmarks 18 median tau (samples) 14.2
+  INT1      replay MWU FPR median 0.018 [min 0.000 max 1.000] pooled 0.087 | predicted median 0.004 | MAE 0.036 | within10pt 0.83
+  INT2      replay MWU FPR median 0.019 [min 0.000 max 0.066] pooled 0.025 | predicted median 0.039 | MAE 0.016 | within10pt 1.00
+  INT5      replay MWU FPR median 0.082 [min 0.008 max 0.153] pooled 0.082 | predicted median 0.105 | MAE 0.050 | within10pt 0.89
+  CONTIG10  replay MWU FPR median 0.201 [min 0.000 max 0.480] pooled 0.211 | predicted median 0.271 | MAE 0.094 | within10pt 0.67
+  SEQ_gap   replay MWU FPR median 0.385 [min 0.000 max 0.904] pooled 0.416 | predicted median 0.458 | MAE 0.255 | within10pt 0.28
+  INT1 paired Wilcoxon FPR median 0.049 (in [3,7]%: 0.44); power@2% paired median 1.00 (>=80%: 1.00) vs MWU power@2% median 1.00
+  power at 1%: INT1=0.98 INT2=0.97 INT5=0.94 CONTIG10=0.95 SEQ_gap=0.96
+  power at 2%: INT1=1.00 INT2=1.00 INT5=1.00 CONTIG10=0.99 SEQ_gap=1.00
+  power at 5%: INT1=1.00 INT2=1.00 INT5=1.00 CONTIG10=1.00 SEQ_gap=1.00
+PREREG model rule: cells within 10 pts = 66/90 = 0.733 (threshold 0.70)
+   B1b_shared 0.733
+rc=0

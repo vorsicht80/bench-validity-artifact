@@ -1,0 +1,4 @@
+cpu04 SEQ_1proc 36.9 | SEQ_nproc 17.5 | INT1r 5.0
+cpu05 SEQ_1proc 32.5 | SEQ_nproc 21.2 | INT1r 3.1
+cpu07 SEQ_1proc 32.5 | SEQ_nproc 12.5 | INT1r 3.8
+cpu08 SEQ_1proc 38.1 | SEQ_nproc 14.4 | INT1r 5.0

@@ -1,0 +1,21 @@
+== regime shared: valid rows 1440, rounds 40, host cpu02, load1 range 6-25
+ FPR at effect 0 (A/A), pooled over kernels (cluster bootstrap over rounds):
+   SEQ_1proc mwu  FPR 0.550 [0.487,0.625] | per kernel K1_sum:0.47 K2_sort:0.42 K4_string:0.47 K5_memcpy:0.82
+   SEQ_nproc mwu  FPR 0.350 [0.269,0.431] | per kernel K1_sum:0.33 K2_sort:0.40 K4_string:0.28 K5_memcpy:0.40
+   INT1r     mwu  FPR 0.025 [0.006,0.050] | per kernel K1_sum:0.00 K2_sort:0.05 K4_string:0.05 K5_memcpy:0.00
+   INT1r     pair FPR 0.062 [0.031,0.094] | per kernel K1_sum:0.07 K2_sort:0.10 K4_string:0.05 K5_memcpy:0.03
+ measured real effect (INT1r rows):
+   S=1.02: K1_sum:+199.0% K2_sort:+1.4% K4_string:+1.9% K5_memcpy:+0.6%
+   S=1.05: K1_sum:+207.9% K2_sort:+3.7% K4_string:+4.8% K5_memcpy:+6.3%
+ power (rejection rate) per kernel; primary test = MWU for SEQ_suite, paired Wilcoxon for INT1/INT1r:
+   S=1.02 SEQ_1proc K1_sum:1.00 K2_sort:0.82 K4_string:0.90 K5_memcpy:0.90
+   S=1.02 SEQ_nproc K1_sum:1.00 K2_sort:0.90 K4_string:0.93 K5_memcpy:0.47
+   S=1.02 INT1r     K1_sum:1.00 K2_sort:1.00 K4_string:0.97 K5_memcpy:0.40
+   S=1.05 SEQ_1proc K1_sum:1.00 K2_sort:1.00 K4_string:1.00 K5_memcpy:1.00
+   S=1.05 SEQ_nproc K1_sum:1.00 K2_sort:1.00 K4_string:1.00 K5_memcpy:1.00
+   S=1.05 INT1r     K1_sum:1.00 K2_sort:1.00 K4_string:1.00 K5_memcpy:1.00
+== PREREG readings (B1d)
+ shared pooled FPR: SEQ_1proc 0.550 SEQ_nproc 0.350 INT1r paired 0.062 INT1r MWU 0.025
+ (A) order matters at equal process level (SEQ_nproc - INT1r >= 10 pts): vs paired 0.287 -> True ; vs MWU 0.325 -> True
+ (C) SEQ_nproc within 5 pts of INT1r: paired False ; MWU False
+rc=0

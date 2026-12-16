@@ -1,0 +1,15 @@
+INT1 mean relative A-B offset (B minus A, deterministic order) vs its window-to-window sd (bias/sd), and the same for INT1r
+B1b_shared pyperf/k1_sum INT1 bias +0.00077 sd 0.05328 ratio 0.01 | INT1r bias +0.00039 sd 0.01698 | FPR INT1 1.00 INT1r 0.12
+B1b_excl pyperf/k4_string INT1 bias -0.00004 sd 0.00270 ratio 0.01 | INT1r bias -0.00004 sd 0.00137 | FPR INT1 0.97 INT1r 0.10
+R3_exclusive bytes/BenchmarkBufferNotEmptyWriteRead INT1 bias +0.00001 sd 0.00152 ratio 0.01 | INT1r bias -0.00000 sd 0.00130 | FPR INT1 0.36 INT1r 0.06
+B1b_excl pyperf/k3_hash INT1 bias -0.00006 sd 0.00301 ratio 0.02 | INT1r bias +0.00003 sd 0.00200 | FPR INT1 0.35 INT1r 0.03
+B1b_excl pyperf/k1_sum INT1 bias +0.00022 sd 0.00278 ratio 0.08 | INT1r bias -0.00011 sd 0.00299 | FPR INT1 0.22 INT1r 0.04
+B1b_shared jmh/k5_memcpy INT1 bias +0.00005 sd 0.00257 ratio 0.02 | INT1r bias -0.00006 sd 0.00427 | FPR INT1 0.20 INT1r 0.03
+B1b_excl jmh/k4_string INT1 bias +0.00001 sd 0.00381 ratio 0.00 | INT1r bias -0.00002 sd 0.00194 | FPR INT1 0.18 INT1r 0.06
+B1b_shared pyperf/k3_hash INT1 bias -0.00005 sd 0.00183 ratio 0.03 | INT1r bias -0.00001 sd 0.00189 | FPR INT1 0.12 INT1r 0.03
+R2_shared_cpu03 bytes/BenchmarkBufferNotEmptyWriteRead INT1 bias +0.00003 sd 0.00171 ratio 0.02 | INT1r bias +0.00006 sd 0.00207 | FPR INT1 0.11 INT1r 0.02
+R1_shared_cpu01 sort/BenchmarkSlicesSortInts INT1 bias +0.00001 sd 0.00112 ratio 0.01 | INT1r bias -0.00001 sd 0.00093 | FPR INT1 0.09 INT1r 0.03
+corr(INT1 FPR, |bias|/sd) over 96 traces: -0.085
+traces INT1 FPR>0.30: [('bytes/BenchmarkBufferNotEmptyWriteRead', np.float64(0.01)), ('pyperf/k1_sum', np.float64(0.01)), ('pyperf/k3_hash', np.float64(0.02)), ('pyperf/k4_string', np.float64(0.01))]
+median |bias|/sd all traces 0.02; max INT1r |bias|/sd 0.05
+rc=0

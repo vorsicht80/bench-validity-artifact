@@ -1,0 +1,18 @@
+reg name segment dominant_period peak/median nyquist_frac frac(period<=2.5) INT1_FPR INT1r_FPR
+B1b_shared pyperf/k1_sum dom_period=2.0 peak/med=17208.5 nyq=0.9462 near2=0.9617 INT1=1.00 INT1r=0.12
+B1b_excl pyperf/k4_string dom_period=1200.0 peak/med=18619.6 nyq=0.0044 near2=0.0068 INT1=0.97 INT1r=0.10
+R3_exclusive bytes/BenchmarkBufferNotEmptyWriteRead dom_period=109.1 peak/med=20.8 nyq=0.0092 near2=0.1800 INT1=0.36 INT1r=0.06
+B1b_excl pyperf/k3_hash dom_period=1200.0 peak/med=27223.7 nyq=0.0008 near2=0.0036 INT1=0.35 INT1r=0.03
+B1b_excl pyperf/k1_sum dom_period=1200.0 peak/med=6863.7 nyq=0.0001 near2=0.0020 INT1=0.22 INT1r=0.04
+B1b_shared jmh/k5_memcpy dom_period=1200.0 peak/med=73.5 nyq=0.0005 near2=0.0950 INT1=0.20 INT1r=0.03
+B1b_excl jmh/k4_string dom_period=4.0 peak/med=311.7 nyq=0.0006 near2=0.1839 INT1=0.18 INT1r=0.06
+B1b_shared pyperf/k3_hash dom_period=1200.0 peak/med=21810.0 nyq=0.0000 near2=0.0026 INT1=0.12 INT1r=0.03
+R2_shared_cpu03 bytes/BenchmarkBufferNotEmptyWriteRead dom_period=400.0 peak/med=3738.4 nyq=0.0005 near2=0.0109 INT1=0.11 INT1r=0.02
+R1_shared_cpu01 sort/BenchmarkSlicesSortInts dom_period=1200.0 peak/med=518.6 nyq=0.0000 near2=0.0309 INT1=0.09 INT1r=0.03
+R3_exclusive sort/BenchmarkSearchWrappers dom_period=240.0 peak/med=14.6 nyq=0.0003 near2=0.2041 INT1=0.08 INT1r=0.05
+R2_shared_cpu03 strconv/BenchmarkAppendQuoteRune dom_period=1200.0 peak/med=117.7 nyq=0.0005 near2=0.1283 INT1=0.08 INT1r=0.04
+B1b_excl gbench/k4_string dom_period=600.0 peak/med=15.5 nyq=0.0001 near2=0.1784 INT1=0.07 INT1r=0.05
+R2_shared_cpu03 strconv/BenchmarkAppendQuote dom_period=1200.0 peak/med=29.0 nyq=0.0003 near2=0.1337 INT1=0.07 INT1r=0.03
+traces with INT1 FPR > 0.30: 4 | nyquist_frac top-decile threshold 0.0017; in top decile: 3 of 4 ; near2 top-decile threshold 0.1831; in top decile: 1
+corr(INT1 FPR, nyquist_frac) over 96 traces: 0.656 ; corr with near2: 0.441
+rc=0

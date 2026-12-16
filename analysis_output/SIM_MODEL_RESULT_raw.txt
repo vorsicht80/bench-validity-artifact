@@ -1,0 +1,123 @@
+AR1(0)           INT1      pred 0.050 | MWU 0.045 Welch 0.049 | paired pred 0.050 Wilcoxon 0.051
+AR1(0)           INT1r     pred 0.050 | MWU 0.042 Welch 0.051 | paired pred 0.050 Wilcoxon 0.050
+AR1(0)           INT2      pred 0.050 | MWU 0.043 Welch 0.051
+AR1(0)           INT2r     pred 0.050 | MWU 0.043 Welch 0.049
+AR1(0)           INT5      pred 0.050 | MWU 0.043 Welch 0.048
+AR1(0)           CONTIG10  pred 0.050 | MWU 0.041 Welch 0.047
+AR1(0)           SEQ_gap   pred 0.050 | MWU 0.042 Welch 0.048
+AR1(0.3)         INT1      pred 0.009 | MWU 0.011 Welch 0.011 | paired pred 0.028 Wilcoxon 0.031
+AR1(0.3)         INT1r     pred 0.020 | MWU 0.023 Welch 0.025 | paired pred 0.049 Wilcoxon 0.050
+AR1(0.3)         INT2      pred 0.040 | MWU 0.037 Welch 0.041
+AR1(0.3)         INT2r     pred 0.059 | MWU 0.052 Welch 0.060
+AR1(0.3)         INT5      pred 0.114 | MWU 0.093 Welch 0.105
+AR1(0.3)         CONTIG10  pred 0.147 | MWU 0.121 Welch 0.137
+AR1(0.3)         SEQ_gap   pred 0.154 | MWU 0.124 Welch 0.138
+AR1(0.6)         INT1      pred 0.000 | MWU 0.003 Welch 0.003 | paired pred 0.018 Wilcoxon 0.020
+AR1(0.6)         INT1r     pred 0.004 | MWU 0.007 Welch 0.007 | paired pred 0.049 Wilcoxon 0.049
+AR1(0.6)         INT2      pred 0.014 | MWU 0.019 Welch 0.020
+AR1(0.6)         INT2r     pred 0.045 | MWU 0.045 Welch 0.051
+AR1(0.6)         INT5      pred 0.176 | MWU 0.151 Welch 0.172
+AR1(0.6)         CONTIG10  pred 0.318 | MWU 0.275 Welch 0.303
+AR1(0.6)         SEQ_gap   pred 0.347 | MWU 0.300 Welch 0.326
+AR1(0.8)         INT1      pred 0.000 | MWU 0.001 Welch 0.001 | paired pred 0.017 Wilcoxon 0.021
+AR1(0.8)         INT1r     pred 0.000 | MWU 0.002 Welch 0.002 | paired pred 0.048 Wilcoxon 0.050
+AR1(0.8)         INT2      pred 0.003 | MWU 0.010 Welch 0.011
+AR1(0.8)         INT2r     pred 0.022 | MWU 0.031 Welch 0.034
+AR1(0.8)         INT5      pred 0.185 | MWU 0.163 Welch 0.190
+AR1(0.8)         CONTIG10  pred 0.476 | MWU 0.435 Welch 0.470
+AR1(0.8)         SEQ_gap   pred 0.549 | MWU 0.500 Welch 0.532
+AR1(0.9)         INT1      pred 0.000 | MWU 0.000 Welch 0.000 | paired pred 0.023 Wilcoxon 0.027
+AR1(0.9)         INT1r     pred 0.000 | MWU 0.001 Welch 0.001 | paired pred 0.050 Wilcoxon 0.051
+AR1(0.9)         INT2      pred 0.002 | MWU 0.007 Welch 0.008
+AR1(0.9)         INT2r     pred 0.010 | MWU 0.023 Welch 0.026
+AR1(0.9)         INT5      pred 0.190 | MWU 0.166 Welch 0.200
+AR1(0.9)         CONTIG10  pred 0.562 | MWU 0.530 Welch 0.563
+AR1(0.9)         SEQ_gap   pred 0.689 | MWU 0.656 Welch 0.687
+AR1(0.97)        INT1      pred 0.000 | MWU 0.000 Welch 0.000 | paired pred 0.037 Wilcoxon 0.037
+AR1(0.97)        INT1r     pred 0.000 | MWU 0.001 Welch 0.001 | paired pred 0.050 Wilcoxon 0.050
+AR1(0.97)        INT2      pred 0.002 | MWU 0.005 Welch 0.006
+AR1(0.97)        INT2r     pred 0.004 | MWU 0.016 Welch 0.018
+AR1(0.97)        INT5      pred 0.211 | MWU 0.167 Welch 0.208
+AR1(0.97)        CONTIG10  pred 0.622 | MWU 0.592 Welch 0.622
+AR1(0.97)        SEQ_gap   pred 0.834 | MWU 0.807 Welch 0.825
+AR1-t3(0)        INT1      pred 0.050 | MWU 0.043 Welch 0.040 | paired pred 0.050 Wilcoxon 0.049
+AR1-t3(0)        INT1r     pred 0.050 | MWU 0.045 Welch 0.041 | paired pred 0.050 Wilcoxon 0.049
+AR1-t3(0)        INT2      pred 0.050 | MWU 0.041 Welch 0.038
+AR1-t3(0)        INT2r     pred 0.050 | MWU 0.044 Welch 0.041
+AR1-t3(0)        INT5      pred 0.050 | MWU 0.043 Welch 0.039
+AR1-t3(0)        CONTIG10  pred 0.050 | MWU 0.042 Welch 0.041
+AR1-t3(0)        SEQ_gap   pred 0.050 | MWU 0.044 Welch 0.042
+AR1-t3(0.3)      INT1      pred 0.009 | MWU 0.008 Welch 0.008 | paired pred 0.028 Wilcoxon 0.029
+AR1-t3(0.3)      INT1r     pred 0.021 | MWU 0.018 Welch 0.017 | paired pred 0.050 Wilcoxon 0.049
+AR1-t3(0.3)      INT2      pred 0.040 | MWU 0.037 Welch 0.037
+AR1-t3(0.3)      INT2r     pred 0.062 | MWU 0.053 Welch 0.052
+AR1-t3(0.3)      INT5      pred 0.114 | MWU 0.101 Welch 0.100
+AR1-t3(0.3)      CONTIG10  pred 0.147 | MWU 0.130 Welch 0.127
+AR1-t3(0.3)      SEQ_gap   pred 0.154 | MWU 0.140 Welch 0.134
+AR1-t3(0.6)      INT1      pred 0.000 | MWU 0.001 Welch 0.001 | paired pred 0.018 Wilcoxon 0.024
+AR1-t3(0.6)      INT1r     pred 0.004 | MWU 0.006 Welch 0.006 | paired pred 0.050 Wilcoxon 0.047
+AR1-t3(0.6)      INT2      pred 0.014 | MWU 0.015 Welch 0.017
+AR1-t3(0.6)      INT2r     pred 0.047 | MWU 0.042 Welch 0.047
+AR1-t3(0.6)      INT5      pred 0.176 | MWU 0.159 Welch 0.167
+AR1-t3(0.6)      CONTIG10  pred 0.318 | MWU 0.294 Welch 0.310
+AR1-t3(0.6)      SEQ_gap   pred 0.347 | MWU 0.320 Welch 0.340
+AR1-t3(0.8)      INT1      pred 0.000 | MWU 0.000 Welch 0.000 | paired pred 0.017 Wilcoxon 0.029
+AR1-t3(0.8)      INT1r     pred 0.000 | MWU 0.002 Welch 0.002 | paired pred 0.049 Wilcoxon 0.050
+AR1-t3(0.8)      INT2      pred 0.003 | MWU 0.009 Welch 0.009
+AR1-t3(0.8)      INT2r     pred 0.023 | MWU 0.028 Welch 0.030
+AR1-t3(0.8)      INT5      pred 0.185 | MWU 0.168 Welch 0.191
+AR1-t3(0.8)      CONTIG10  pred 0.476 | MWU 0.451 Welch 0.481
+AR1-t3(0.8)      SEQ_gap   pred 0.549 | MWU 0.524 Welch 0.550
+AR1-t3(0.9)      INT1      pred 0.000 | MWU 0.000 Welch 0.000 | paired pred 0.023 Wilcoxon 0.036
+AR1-t3(0.9)      INT1r     pred 0.000 | MWU 0.001 Welch 0.001 | paired pred 0.050 Wilcoxon 0.048
+AR1-t3(0.9)      INT2      pred 0.002 | MWU 0.005 Welch 0.006
+AR1-t3(0.9)      INT2r     pred 0.010 | MWU 0.020 Welch 0.021
+AR1-t3(0.9)      INT5      pred 0.190 | MWU 0.169 Welch 0.204
+AR1-t3(0.9)      CONTIG10  pred 0.562 | MWU 0.542 Welch 0.575
+AR1-t3(0.9)      SEQ_gap   pred 0.689 | MWU 0.668 Welch 0.690
+AR1-t3(0.97)     INT1      pred 0.000 | MWU 0.000 Welch 0.000 | paired pred 0.037 Wilcoxon 0.043
+AR1-t3(0.97)     INT1r     pred 0.000 | MWU 0.001 Welch 0.001 | paired pred 0.050 Wilcoxon 0.049
+AR1-t3(0.97)     INT2      pred 0.002 | MWU 0.004 Welch 0.005
+AR1-t3(0.97)     INT2r     pred 0.004 | MWU 0.016 Welch 0.017
+AR1-t3(0.97)     INT5      pred 0.211 | MWU 0.166 Welch 0.211
+AR1-t3(0.97)     CONTIG10  pred 0.622 | MWU 0.605 Welch 0.637
+AR1-t3(0.97)     SEQ_gap   pred 0.834 | MWU 0.822 Welch 0.837
+P2(0.1)          INT1      pred 0.275 | MWU 0.257 Welch 0.290 | paired pred 0.227 Wilcoxon 0.257
+P2(0.1)          INT1r     pred 0.064 | MWU 0.053 Welch 0.059 | paired pred 0.052 Wilcoxon 0.049
+P2(0.1)          INT2      pred 0.038 | MWU 0.031 Welch 0.035
+P2(0.1)          INT2r     pred 0.038 | MWU 0.033 Welch 0.036
+P2(0.1)          INT5      pred 0.047 | MWU 0.040 Welch 0.044
+P2(0.1)          CONTIG10  pred 0.038 | MWU 0.036 Welch 0.039
+P2(0.1)          SEQ_gap   pred 0.038 | MWU 0.034 Welch 0.038
+P2(0.5)          INT1      pred 0.669 | MWU 0.983 Welch 0.989 | paired pred 0.459 Wilcoxon 0.972
+P2(0.5)          INT1r     pred 0.095 | MWU 0.096 Welch 0.106 | paired pred 0.050 Wilcoxon 0.049
+P2(0.5)          INT2      pred 0.004 | MWU 0.005 Welch 0.006
+P2(0.5)          INT2r     pred 0.004 | MWU 0.004 Welch 0.005
+P2(0.5)          INT5      pred 0.036 | MWU 0.020 Welch 0.025
+P2(0.5)          CONTIG10  pred 0.004 | MWU 0.003 Welch 0.004
+P2(0.5)          SEQ_gap   pred 0.004 | MWU 0.004 Welch 0.005
+P2(0.9)          INT1      pred 0.884 | MWU 1.000 Welch 1.000 | paired pred 0.525 Wilcoxon 1.000
+P2(0.9)          INT1r     pred 0.129 | MWU 0.126 Welch 0.151 | paired pred 0.061 Wilcoxon 0.050
+P2(0.9)          INT2      pred 0.000 | MWU 0.000 Welch 0.000
+P2(0.9)          INT2r     pred 0.000 | MWU 0.000 Welch 0.000
+P2(0.9)          INT5      pred 0.026 | MWU 0.005 Welch 0.000
+P2(0.9)          CONTIG10  pred 0.000 | MWU 0.000 Welch 0.000
+P2(0.9)          SEQ_gap   pred 0.000 | MWU 0.000 Welch 0.000
+== summary
+  gauss  MWU    cells 42 within10pt 1.00 MAE 0.015
+  gauss  Welch  cells 42 within10pt 1.00 MAE 0.005
+  gauss  paired Wilcoxon cells 12 within10pt 1.00 MAE 0.002
+  heavy  MWU    cells 42 within10pt 1.00 MAE 0.010
+  heavy  Welch  cells 42 within10pt 1.00 MAE 0.007
+  heavy  paired Wilcoxon cells 12 within10pt 1.00 MAE 0.004
+  p2     MWU    cells 21 within10pt 0.90 MAE 0.025
+  p2     Welch  cells 21 within10pt 0.90 MAE 0.026
+  p2     paired Wilcoxon cells 6 within10pt 0.67 MAE 0.172
+== real traces: paired-test predictor, cells within 10 pts: 184/192 = 0.958
+  worst B1b_excl pyperf/k4_string INT1 pred 0.158 replay 0.887
+  worst B1b_shared pyperf/k1_sum INT1 pred 0.525 replay 1.000
+  worst R3_exclusive bytes/BenchmarkBufferNotEmptyWriteRead INT1 pred 0.048 replay 0.317
+  worst B1b_shared jmh/k5_memcpy INT1 pred 0.040 replay 0.271
+  worst B1b_excl pyperf/k3_hash INT1 pred 0.061 replay 0.290
+  worst B1b_excl jmh/k4_string INT1 pred 0.170 replay 0.346
+rc=0

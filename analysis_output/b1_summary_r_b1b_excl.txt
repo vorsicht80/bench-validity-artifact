@@ -1,0 +1,13 @@
+== B1b_excl
+  INT1   MWU FPR median 0.015 pooled 0.109 max 0.968 | traces with FPR>0.10: 4/18 | pred median 0.018 within10pt 0.83
+  INT1r  MWU FPR median 0.035 pooled 0.040 max 0.111 | traces with FPR>0.10: 2/18 | pred median 0.025 within10pt 1.00
+  INT2   MWU FPR median 0.021 pooled 0.052 max 0.546 | traces with FPR>0.10: 2/18 | pred median 0.018 within10pt 0.89
+  INT2r  MWU FPR median 0.037 pooled 0.036 max 0.073 | traces with FPR>0.10: 0/18 | pred median 0.038 within10pt 1.00
+  INT1   paired Wilcoxon FPR median 0.124(mean) 0.053(median) max 0.887; power@2% median 1.00, min 0.89
+  INT1r  paired Wilcoxon FPR median 0.050(mean) 0.050(median) max 0.064; power@2% median 1.00, min 0.92
+    flagged jmh/k3_hash tau 1.0 INT1 0.00 INT1r 0.11 | INT1 paired 0.00 INT1r paired 0.05
+    flagged jmh/k4_string tau 1.0 INT1 0.18 INT1r 0.06 | INT1 paired 0.35 INT1r paired 0.05
+    flagged pyperf/k1_sum tau 47.5 INT1 0.22 INT1r 0.04 | INT1 paired 0.19 INT1r paired 0.04
+    flagged pyperf/k3_hash tau 115.0 INT1 0.35 INT1r 0.03 | INT1 paired 0.29 INT1r paired 0.04
+    flagged pyperf/k4_string tau 226.2 INT1 0.97 INT1r 0.10 | INT1 paired 0.89 INT1r paired 0.06
+rc=0

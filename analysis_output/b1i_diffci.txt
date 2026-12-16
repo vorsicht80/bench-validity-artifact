@@ -1,0 +1,16 @@
+== i_shared (b1i_shared) designs ['INT1r', 'INT1r_1proc', 'SEQ_1proc', 'SEQ_nproc']
+  process (SEQ_1proc - SEQ_nproc), MWU         -2.5 pts [ -14.4,   +9.4]  rounds=40
+  order   (SEQ_nproc - INT1r), MWU            +44.4 pts [ +35.0,  +53.8]  rounds=40
+  pairing (INT1r paired - INT1r MWU)           +4.4 pts [  +0.6,   +8.1]  rounds=40
+  process at INT1r (INT1r_1proc - INT1r), MWU   +1.9 pts [  -1.2,   +5.0]  rounds=40
+  order at 1proc (SEQ_1proc - INT1r_1proc), MWU  +40.0 pts [ +31.2,  +48.8]  rounds=40
+  interaction (proc effect seq - proc effect int)   -4.4 pts [ -15.6,   +7.5]  rounds=40
+  pairing at 1proc (INT1r_1proc paired - MWU)   +8.8 pts [  +3.8,  +13.8]  rounds=40
+== i_excl (b1i_excl) designs ['INT1r', 'INT1r_1proc', 'SEQ_1proc', 'SEQ_nproc']
+  process (SEQ_1proc - SEQ_nproc), MWU        +35.0 pts [ +28.1,  +41.9]  rounds=40
+  order   (SEQ_nproc - INT1r), MWU             +1.2 pts [  -3.8,   +6.2]  rounds=40
+  pairing (INT1r paired - INT1r MWU)           -1.9 pts [  -4.4,   +0.0]  rounds=40
+  process at INT1r (INT1r_1proc - INT1r), MWU  +18.1 pts [ +13.1,  +23.1]  rounds=40
+  order at 1proc (SEQ_1proc - INT1r_1proc), MWU  +18.1 pts [ +11.2,  +25.6]  rounds=40
+  interaction (proc effect seq - proc effect int)  +16.9 pts [  +8.1,  +26.2]  rounds=40
+  pairing at 1proc (INT1r_1proc paired - MWU)   +4.4 pts [  +0.0,   +8.8]  rounds=40
