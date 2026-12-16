@@ -22,7 +22,8 @@ processes, pairing in the test). The accompanying paper is in preparation.
 L1 `b1d_shared`, L2 `b1d_excl`, L3 `b1d_w_shared` (second CPU model), L4 `b1c_shared`,
 L5 `b1c_excl`, L6 `b1h_jshared` (JMH), L7 `b1h_jexcl` (JMH), L8 `b1i_shared`,
 L9 `b1i_excl` (fixed iteration counts, includes the persistent-process cell),
-L10 `b1k_shared`, L11-L14 `b1m_h_cpu04/05/07/08`, L15 `b1n_excl` (placement control).
+L10 `b1k_shared`, L11-L14 `b1m_h_cpu04/05/07/08`, L15 `b1n_excl` (placement control),
+L16, L17 `b1p_shared`, `b1p_excl` (calibrated versus fixed iteration counts; rows also contain `IA`, `IB`, the iteration counts).
 
 ## Which script produces what
 
@@ -36,6 +37,7 @@ L10 `b1k_shared`, L11-L14 `b1m_h_cpu04/05/07/08`, L15 `b1n_excl` (placement cont
 | Randomization test | `analyze_rand.py`, `analyze_rand2.py` |
 | Per-kernel / without-K5 interaction, label-sign check | `analyze_sens.py` |
 | Cost table | `analyze_cost.py` |
+| Iteration calibration test | `analyze_b1p.py` |
 | Replay, predictor, misclassification (Tables 2, 3; Fig. 3) | `analyze_b1_v2.py`, `misclass_b1.py`, `sim_model.py`, `analyze_negr.py` |
 
 Output of each script as used in the paper is in `analysis_output/`.
