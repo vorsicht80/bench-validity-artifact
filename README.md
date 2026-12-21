@@ -1,4 +1,4 @@
-# Order, Process, and Pairing: false positives in A/B microbenchmarking — measurement artifact
+# False Positives in A/B Microbenchmark Comparisons: Effects of Sample Order, Process Lifetime, and Pairing — measurement artifact
 
 Scripts, kernels, raw measurements and analysis output
 for the study of false-positive inflation in A/B microbenchmarking (A/A
